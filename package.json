@@ -17,10 +17,10 @@
     "mockjs": "^1.1.0"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^5.0.4",
+    "@vitejs/plugin-vue": "^6.1.1",
     "less": "^4.2.0",
     "less-loader": "^11.1.0",
-    "vite": "^5.2.0",
+    "vite": "^8.4.1",
     "postcss-px-to-viewport": "^1.1.1"
   }
 }
